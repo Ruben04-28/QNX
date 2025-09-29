@@ -1,0 +1,1473 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/bottom_nav"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Logo -->
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="wrap_content"
+                android:layout_height="70dp"
+                android:src="@drawable/squarelogo"
+                android:contentDescription="App Logo"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="16dp"
+                android:adjustViewBounds="true"
+                android:scaleType="fitCenter" />
+
+            <!-- Banner -->
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginBottom="16dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/freshveg" />
+
+            <!-- Search bar -->
+            <EditText
+                android:id="@+id/searchEditText"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginBottom="16dp"
+                android:background="@android:drawable/edit_text"
+                android:drawableLeft="@drawable/searchlogo"
+                android:drawablePadding="8dp"
+                android:hint="Search Store"
+                android:padding="12dp"
+                android:focusable="true"
+                android:clickable="true" />
+
+            <!-- Exclusive Offer Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingVertical="8dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Exclusive Offer"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="See all"
+                    android:textColor="#00A86B"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Products Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <!-- Organic Bananas Card -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:layout_marginEnd="8dp">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="100dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/organicbananas" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Organic Bananas"
+                        android:textStyle="bold"
+                        android:paddingTop="4dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="7pcs, Price" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱100"
+                        android:textStyle="bold" />
+
+                    <!-- Plus + Heart Row -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="1dp">
+
+                        <Button
+                            android:id="@+id/btnAddBanana"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="+"
+                            android:backgroundTint="#00A86B"
+                            android:textColor="#FFFFFF" />
+
+                        <ImageView
+                            android:id="@+id/heartBanana"
+                            android:layout_width="24dp"
+                            android:layout_height="18dp"
+                            android:layout_marginStart="12dp"
+                            android:contentDescription="Banana Heart"
+                            android:src="@drawable/hartyy" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Red Apple Card -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="8dp">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="100dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/redapp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Red Apple"
+                        android:textStyle="bold"
+                        android:paddingTop="4dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1kg, Price" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱100"
+                        android:textStyle="bold" />
+
+                    <!-- Plus + Heart Row -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="1dp">
+
+                        <Button
+                            android:id="@+id/btnAddApple"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="+"
+                            android:backgroundTint="#00A86B"
+                            android:textColor="#FFFFFF" />
+
+                        <ImageView
+                            android:id="@+id/heartApple"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/hartyy"
+                            android:layout_marginStart="12dp"
+                            android:contentDescription="Apple Heart" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Best Selling Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingVertical="16dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Best Selling"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="See all"
+                    android:textColor="#00A86B"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Best Selling Products -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <!-- Bell Pepper -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:layout_margin="8dp"
+                        android:background="@android:color/white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="150dp"
+                            android:layout_height="120dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/pepper" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Bell Pepper Red"
+                            android:textStyle="bold"
+                            android:paddingTop="4dp"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="1kg, Price"
+                            android:textSize="12sp"
+                            android:textColor="#666666" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₱100"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:paddingTop="2dp" />
+
+                        <!-- Plus + Heart Row -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="1dp">
+
+                            <Button
+                                android:id="@+id/btnAddPepper"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="+"
+                                android:backgroundTint="#00A86B"
+                                android:textColor="#FFFFFF" />
+
+                            <ImageView
+                                android:id="@+id/heartPepper"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/hartyy"
+                                android:layout_marginStart="12dp"
+                                android:contentDescription="Pepper Heart" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Ginger -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:layout_margin="8dp"
+                        android:background="@android:color/white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="150dp"
+                            android:layout_height="120dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/ginger" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Ginger"
+                            android:textStyle="bold"
+                            android:paddingTop="4dp"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="250gm, Price"
+                            android:textSize="12sp"
+                            android:textColor="#666666" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₱100"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:paddingTop="2dp" />
+
+                        <!-- Plus + Heart Row -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="1dp">
+
+                            <Button
+                                android:id="@+id/btnAddGinger"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="+"
+                                android:backgroundTint="#00A86B"
+                                android:textColor="#FFFFFF" />
+
+                            <ImageView
+                                android:id="@+id/heartGinger"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/hartyy"
+                                android:layout_marginStart="12dp"
+                                android:contentDescription="Ginger Heart" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <!-- Extra Best Selling Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:paddingTop="16dp">
+
+                <!-- Beef Bone -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:layout_margin="8dp"
+                    android:background="@android:color/white"
+                    android:elevation="2dp">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="100dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/beefbone" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Beef Bone"
+                        android:textStyle="bold"
+                        android:paddingTop="4dp"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1kg, Price"
+                        android:textSize="12sp"
+                        android:textColor="#666666" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱100"
+                        android:textStyle="bold"
+                        android:textSize="14sp"
+                        android:paddingTop="2dp" />
+
+                    <!-- Plus + Heart Row -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="1dp">
+
+                        <Button
+                            android:id="@+id/btnAddBeef"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="+"
+                            android:backgroundTint="#00A86B"
+                            android:textColor="#FFFFFF" />
+
+                        <ImageView
+                            android:id="@+id/heartBeef"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/hartyy"
+                            android:layout_marginStart="12dp"
+                            android:contentDescription="Beef Heart" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Broil Chicken -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:layout_margin="8dp"
+                    android:background="@android:color/white"
+                    android:elevation="2dp">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="100dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/broilchick" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Broil Chicken"
+                        android:textStyle="bold"
+                        android:paddingTop="4dp"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1kg, Price"
+                        android:textSize="12sp"
+                        android:textColor="#666666" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱100"
+                        android:textStyle="bold"
+                        android:textSize="14sp"
+                        android:paddingTop="2dp" />
+
+                    <!-- Plus + Heart Row -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="1dp">
+
+                        <Button
+                            android:id="@+id/btnAddChicken"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="+"
+                            android:backgroundTint="#00A86B"
+                            android:textColor="#FFFFFF" />
+
+                        <ImageView
+                            android:id="@+id/heartChicken"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/hartyy"
+                            android:layout_marginStart="12dp"
+                            android:contentDescription="Chicken Heart" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <!-- Beverages Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingVertical="16dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Beverages"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="See all"
+                    android:textColor="#00A86B"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Beverages Products Row -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <!-- Beverage 1 -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:layout_margin="8dp"
+                        android:background="@android:color/white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="150dp"
+                            android:layout_height="110dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/dayetcoke" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Diet Coke"
+                            android:textStyle="bold"
+                            android:paddingTop="4dp"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="355ml, Price"
+                            android:textSize="12sp"
+                            android:textColor="#666666" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₱100"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:paddingTop="2dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="1dp">
+
+                            <Button
+                                android:id="@+id/btnAddBeverage1"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="+"
+                                android:backgroundTint="#00A86B"
+                                android:textColor="#FFFFFF" />
+
+                            <ImageView
+                                android:id="@+id/heartBeverage1"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/hartyy"
+                                android:layout_marginStart="12dp"
+                                android:contentDescription="Beverage 1 Heart" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Beverage 2 -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:layout_margin="8dp"
+                        android:background="@android:color/white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="150dp"
+                            android:layout_height="120dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/sprayt" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Sprite Can"
+                            android:textStyle="bold"
+                            android:paddingTop="4dp"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="325ml, Price"
+                            android:textSize="12sp"
+                            android:textColor="#666666" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₱100"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:paddingTop="2dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="1dp">
+
+                            <Button
+                                android:id="@+id/btnAddBeverage2"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="+"
+                                android:backgroundTint="#00A86B"
+                                android:textColor="#FFFFFF" />
+
+                            <ImageView
+                                android:id="@+id/heartBeverage2"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/hartyy"
+                                android:layout_marginStart="12dp"
+                                android:contentDescription="Beverage 2 Heart" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Beverage 3 -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:layout_margin="8dp"
+                        android:background="@android:color/white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="150dp"
+                            android:layout_height="120dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/apuljus" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Apple and Grape Juice"
+                            android:textStyle="bold"
+                            android:paddingTop="4dp"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="2l, Price"
+                            android:textSize="12sp"
+                            android:textColor="#666666" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₱100"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:paddingTop="2dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="1dp">
+
+                            <Button
+                                android:id="@+id/btnAddBeverage3"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="+"
+                                android:backgroundTint="#00A86B"
+                                android:textColor="#FFFFFF" />
+
+                            <ImageView
+                                android:id="@+id/heartBeverage3"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/hartyy"
+                                android:layout_marginStart="12dp"
+                                android:contentDescription="Beverage 3 Heart" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Beverage 4 -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:layout_margin="8dp"
+                        android:background="@android:color/white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="150dp"
+                            android:layout_height="120dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/jusorange" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Orange Juice"
+                            android:textStyle="bold"
+                            android:paddingTop="4dp"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="2l, Price"
+                            android:textSize="12sp"
+                            android:textColor="#666666" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₱100"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:paddingTop="2dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="1dp">
+
+                            <Button
+                                android:id="@+id/btnAddBeverage4"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="+"
+                                android:backgroundTint="#00A86B"
+                                android:textColor="#FFFFFF" />
+
+                            <ImageView
+                                android:id="@+id/heartBeverage4"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/hartyy"
+                                android:layout_marginStart="12dp"
+                                android:contentDescription="Beverage 4 Heart" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Beverage 5 -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:layout_margin="8dp"
+                        android:background="@android:color/white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="150dp"
+                            android:layout_height="120dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/cangcoke" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Coca Cola Can"
+                            android:textStyle="bold"
+                            android:paddingTop="4dp"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="325ml, Price"
+                            android:textSize="12sp"
+                            android:textColor="#666666" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₱100"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:paddingTop="2dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="1dp">
+
+                            <Button
+                                android:id="@+id/btnAddBeverage5"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="+"
+                                android:backgroundTint="#00A86B"
+                                android:textColor="#FFFFFF" />
+
+                            <ImageView
+                                android:id="@+id/heartBeverage5"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/hartyy"
+                                android:layout_marginStart="12dp"
+                                android:contentDescription="Beverage 5 Heart" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Beverage 6 -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:layout_margin="8dp"
+                        android:background="@android:color/white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="150dp"
+                            android:layout_height="120dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/papsican" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Pepsi Can"
+                            android:textStyle="bold"
+                            android:paddingTop="4dp"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="330ml, Price"
+                            android:textSize="12sp"
+                            android:textColor="#666666" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₱100"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:paddingTop="2dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="1dp">
+
+                            <Button
+                                android:id="@+id/btnAddBeverage6"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="+"
+                                android:backgroundTint="#00A86B"
+                                android:textColor="#FFFFFF" />
+
+                            <ImageView
+                                android:id="@+id/heartBeverage6"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/hartyy"
+                                android:layout_marginStart="12dp"
+                                android:contentDescription="Beverage 6 Heart" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </HorizontalScrollView>
+            <!-- Beverages Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingVertical="16dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Egg"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="See all"
+                    android:textColor="#00A86B"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Vertical Scroll with Grid -->
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fillViewport="true">
+
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2"
+                    android:orientation="horizontal"
+                    android:padding="8dp">
+
+                    <!-- Beverage 1 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:layout_margin="8dp"
+                        android:background="@android:color/white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="120dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/eggchickred" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Egg Chicken Red"
+                            android:textStyle="bold"
+                            android:paddingTop="4dp"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="4pcs, Price"
+                            android:textSize="12sp"
+                            android:textColor="#666666" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₱100"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:paddingTop="2dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="4dp">
+
+                            <Button
+                                android:id="@+id/btnAddEggChickenRed"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="+"
+                                android:backgroundTint="#00A86B"
+                                android:textColor="#FFFFFF" />
+
+                            <ImageView
+                                android:id="@+id/heartEggChickenRed"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/hartyy"
+                                android:layout_marginStart="12dp"
+                                android:contentDescription="Beverage 1 Heart" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Beverage 2 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:layout_margin="8dp"
+                        android:background="@android:color/white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="120dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/eggchickwhite" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Egg Chicken white"
+                            android:textStyle="bold"
+                            android:paddingTop="4dp"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="180g, Price"
+                            android:textSize="12sp"
+                            android:textColor="#666666" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₱100"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:paddingTop="2dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="4dp">
+
+                            <Button
+                                android:id="@+id/btnAddEggChickenWhite"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="+"
+                                android:backgroundTint="#00A86B"
+                                android:textColor="#FFFFFF" />
+
+                            <ImageView
+                                android:id="@+id/heartEggChickenWhite"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/hartyy"
+                                android:layout_marginStart="12dp"
+                                android:contentDescription="Beverage 2 Heart" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Beverage 3 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:layout_margin="8dp"
+                        android:background="@android:color/white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="120dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/eggpasta" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Egg Pasta"
+                            android:textStyle="bold"
+                            android:paddingTop="4dp"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="30gm, Price"
+                            android:textSize="12sp"
+                            android:textColor="#666666" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₱100"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:paddingTop="2dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="4dp">
+
+                            <Button
+                                android:id="@+id/btnAddEggPasta"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="+"
+                                android:backgroundTint="#00A86B"
+                                android:textColor="#FFFFFF" />
+
+                            <ImageView
+                                android:id="@+id/hearteggpasta"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/hartyy"
+                                android:layout_marginStart="12dp"
+                                android:contentDescription="Beverage 3 Heart" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Beverage 4 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:layout_margin="8dp"
+                        android:background="@android:color/white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="120dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/eggnoodles" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Egg Noodles"
+                            android:textStyle="bold"
+                            android:paddingTop="4dp"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="2L, Price"
+                            android:textSize="12sp"
+                            android:textColor="#666666" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₱100"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:paddingTop="2dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="4dp">
+
+                            <Button
+                                android:id="@+id/btnAddEggNoodless"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="+"
+                                android:backgroundTint="#00A86B"
+                                android:textColor="#FFFFFF" />
+
+                            <ImageView
+                                android:id="@+id/hearteggnoodless"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/hartyy"
+                                android:layout_marginStart="12dp"
+                                android:contentDescription="Beverage 4 Heart" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Beverage 5 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:layout_margin="8dp"
+                        android:background="@android:color/white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="120dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/mayonegg" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Mayonnais Eggless"
+                            android:textStyle="bold"
+                            android:paddingTop="4dp"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="32gm, Price"
+                            android:textSize="12sp"
+                            android:textColor="#666666" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₱100"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:paddingTop="2dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="4dp"
+                            android:layout_gravity="start">
+
+                            <Button
+                                android:id="@+id/btnAddEgg"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="+"
+                                android:backgroundTint="#00A86B"
+                                android:textColor="#FFFFFF"
+                                android:padding="0dp"
+                                android:textSize="14sp" />
+
+
+                            <ImageView
+                                android:id="@+id/heartEgg"
+                                android:layout_width="36dp"
+                                android:layout_height="36dp"
+                                android:src="@drawable/hartyy"
+                                android:layout_marginStart="12dp"
+                                android:contentDescription="Beverage 5 Heart"
+                                android:padding="4dp" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <!-- Beverage 6 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:orientation="vertical"
+                        android:padding="8dp"
+                        android:layout_margin="8dp"
+                        android:background="@android:color/white"
+                        android:elevation="2dp">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="120dp"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/eggnoodlestwo" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="EggNoodles"
+                            android:textStyle="bold"
+                            android:paddingTop="4dp"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="30gm, Price"
+                            android:textSize="12sp"
+                            android:textColor="#666666" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="₱100"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:paddingTop="2dp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="4dp">
+
+                            <Button
+                                android:id="@+id/btnAddEggNoodles"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="+"
+                                android:backgroundTint="#00A86B"
+                                android:textColor="#FFFFFF" />
+
+                            <ImageView
+                                android:id="@+id/heartNoodles"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:layout_marginStart="12dp"
+                                android:contentDescription="Beverage 6 Heart"
+                                android:src="@drawable/hartyy" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </GridLayout>
+            </ScrollView>
+
+            <!-- Dummy extra space -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:background="#EEEEEE" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <LinearLayout
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#FFFFFF"
+        android:layout_alignParentBottom="true"
+        android:weightSum="5"
+        android:elevation="8dp">
+
+        <!-- Shop -->
+        <LinearLayout
+            android:id="@+id/navShop"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/shop"
+                android:contentDescription="Shop" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Shop"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Explore -->
+        <LinearLayout
+            android:id="@+id/navExplore"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageView
+                android:layout_width="35dp"
+                android:layout_height="24dp"
+                android:src="@drawable/explore"
+                android:contentDescription="Explore" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Explore"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Cart -->
+        <LinearLayout
+            android:id="@+id/navCart"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/cart"
+                android:contentDescription="Cart" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cart"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Favourite -->
+        <LinearLayout
+            android:id="@+id/navFavourite"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/favourite"
+                android:contentDescription="Favourite" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Favourite"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Account -->
+        <LinearLayout
+            android:id="@+id/navAccount"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/account"
+                android:contentDescription="Account" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Account"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

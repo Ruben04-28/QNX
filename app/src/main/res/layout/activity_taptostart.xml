@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#057654"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:src="@drawable/circlelogoqxn"
+        android:contentDescription="QNX Grocery Logo" />
+
+    <Button
+        android:id="@+id/btn_get_started"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/logo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#FF8C00"
+        android:padding="12dp"
+        android:text="Tap to Start"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false" />
+
+</RelativeLayout>

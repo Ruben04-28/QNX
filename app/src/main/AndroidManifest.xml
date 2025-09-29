@@ -1,0 +1,35 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.qxngrocery">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/circlelogoqxn"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/circlelogoqxn"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.QXNGrocery">
+
+
+        <activity
+            android:name=".TaptoStartActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".MainActivity" android:exported="false" />
+        <activity android:name=".GetStartedActivity" android:exported="false" />
+        <activity android:name=".SignUpActivity" android:exported="false" />
+        <activity android:name=".LoginActivity" android:exported="false" />
+        <activity android:name=".HomeScreenActivity" android:exported="false" />
+        <activity android:name=".ExploreActivity" android:exported="false" />
+        <activity android:name=".FavouriteActivity" android:exported="false" />
+        <activity android:name=".CartActivity" android:exported="false" />
+        <activity android:name=".AccountActivity" android:exported="false" />
+    </application>
+</manifest>
